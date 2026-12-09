@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MilliBase\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09T12:57:28+00:00\n"
+"POT-Creation-Date: 2026-12-09T19:39:27+00:00\n"
 "PO-Revision-Date: 2026-09-12 09:31+0000\n"
 "Last-Translator: Philipp Wellmer <philipp@millipress.com>\n"
 "Language-Team: Japanese <https://translate.millipress.com/projects/"
@@ -247,23 +247,23 @@ msgstr "キャンセル"
 msgid "Clear stored value"
 msgstr "保存された値を削除"
 
-#: assets/js/components/Header.jsx:153
+#: assets/js/components/Header.jsx:152
 msgid "Saving…"
 msgstr "保存中…"
 
-#: assets/js/components/Header.jsx:154
+#: assets/js/components/Header.jsx:153
 msgid "Save Settings"
 msgstr "設定を保存"
 
-#: assets/js/components/Header.jsx:172 assets/js/components/Header.jsx:286
+#: assets/js/components/Header.jsx:171 assets/js/components/Header.jsx:285
 msgid "More Actions"
 msgstr "その他の操作"
 
-#: assets/js/components/Header.jsx:245
+#: assets/js/components/Header.jsx:244
 msgid "Reset all Settings"
 msgstr "すべての設定をリセット"
 
-#: assets/js/components/Header.jsx:271
+#: assets/js/components/Header.jsx:270
 msgid "Restore previous Settings"
 msgstr "以前の設定を復元"
 
@@ -275,27 +275,27 @@ msgstr "この指標について"
 msgid "Learn more"
 msgstr "詳細を見る"
 
-#: assets/js/components/SettingsApp.jsx:30
+#: assets/js/components/SettingsApp.jsx:29
 msgid "Settings could not be loaded"
 msgstr "設定を読み込めませんでした"
 
-#: assets/js/components/SettingsApp.jsx:41
+#: assets/js/components/SettingsApp.jsx:40
 msgid "Resetting..."
 msgstr "リセット中..."
 
-#: assets/js/components/SettingsApp.jsx:42
+#: assets/js/components/SettingsApp.jsx:41
 msgid "Reset to defaults"
 msgstr "デフォルトにリセット"
 
-#: assets/js/components/SettingsApp.jsx:51
+#: assets/js/components/SettingsApp.jsx:50
 msgid "Reloading..."
 msgstr "再読み込み中..."
 
-#: assets/js/components/SettingsApp.jsx:52
+#: assets/js/components/SettingsApp.jsx:51
 msgid "Reload"
 msgstr "再読み込み"
 
-#: assets/js/components/SettingsApp.jsx:58
+#: assets/js/components/SettingsApp.jsx:57
 msgid ""
 "Resetting will replace the stored settings with the defaults. Your current "
 "settings — including the corrupt value — will be backed up automatically and "
@@ -305,27 +305,27 @@ msgstr ""
 "は、破損した値も含めて自動的にバックアップされ、後でヘッダーメニューから復元"
 "できます。"
 
-#: assets/js/components/SettingsApp.jsx:71
+#: assets/js/components/SettingsApp.jsx:70
 msgid "Connection Error"
 msgstr "接続エラー"
 
-#: assets/js/components/SettingsApp.jsx:81
+#: assets/js/components/SettingsApp.jsx:80
 msgid "Retrying..."
 msgstr "再試行中..."
 
-#: assets/js/components/SettingsApp.jsx:82
+#: assets/js/components/SettingsApp.jsx:81
 msgid "Try Again"
 msgstr "再試行"
 
-#: assets/js/components/SettingsApp.jsx:89
+#: assets/js/components/SettingsApp.jsx:88
 msgid "Need help fixing this issue?"
 msgstr "この問題の解決にお困りですか ?"
 
-#: assets/js/components/SettingsApp.jsx:99
+#: assets/js/components/SettingsApp.jsx:98
 msgid "View Troubleshooting Guide"
 msgstr "トラブルシューティングガイドを見る"
 
-#: assets/js/components/SettingsApp.jsx:164
+#: assets/js/components/SettingsApp.jsx:158
 msgid "Loading settings..."
 msgstr "設定を読み込み中..."
 

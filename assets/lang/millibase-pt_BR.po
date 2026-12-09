@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MilliBase\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09T12:57:28+00:00\n"
+"POT-Creation-Date: 2026-12-09T19:39:27+00:00\n"
 "PO-Revision-Date: 2026-09-11 12:54+0000\n"
 "Last-Translator: Philipp Wellmer <philipp@millipress.com>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.millipress.com/"
@@ -249,23 +249,23 @@ msgstr "Cancelar"
 msgid "Clear stored value"
 msgstr "Limpar o valor armazenado"
 
-#: assets/js/components/Header.jsx:153
+#: assets/js/components/Header.jsx:152
 msgid "Saving…"
 msgstr "Salvando…"
 
-#: assets/js/components/Header.jsx:154
+#: assets/js/components/Header.jsx:153
 msgid "Save Settings"
 msgstr "Salvar configurações"
 
-#: assets/js/components/Header.jsx:172 assets/js/components/Header.jsx:286
+#: assets/js/components/Header.jsx:171 assets/js/components/Header.jsx:285
 msgid "More Actions"
 msgstr "Mais ações"
 
-#: assets/js/components/Header.jsx:245
+#: assets/js/components/Header.jsx:244
 msgid "Reset all Settings"
 msgstr "Redefinir todas as configurações"
 
-#: assets/js/components/Header.jsx:271
+#: assets/js/components/Header.jsx:270
 msgid "Restore previous Settings"
 msgstr "Restaurar configurações anteriores"
 
@@ -277,27 +277,27 @@ msgstr "Sobre esta métrica"
 msgid "Learn more"
 msgstr "Saiba mais"
 
-#: assets/js/components/SettingsApp.jsx:30
+#: assets/js/components/SettingsApp.jsx:29
 msgid "Settings could not be loaded"
 msgstr "Não foi possível carregar as configurações"
 
-#: assets/js/components/SettingsApp.jsx:41
+#: assets/js/components/SettingsApp.jsx:40
 msgid "Resetting..."
 msgstr "Redefinindo..."
 
-#: assets/js/components/SettingsApp.jsx:42
+#: assets/js/components/SettingsApp.jsx:41
 msgid "Reset to defaults"
 msgstr "Redefinir para os padrões"
 
-#: assets/js/components/SettingsApp.jsx:51
+#: assets/js/components/SettingsApp.jsx:50
 msgid "Reloading..."
 msgstr "Recarregando..."
 
-#: assets/js/components/SettingsApp.jsx:52
+#: assets/js/components/SettingsApp.jsx:51
 msgid "Reload"
 msgstr "Recarregar"
 
-#: assets/js/components/SettingsApp.jsx:58
+#: assets/js/components/SettingsApp.jsx:57
 msgid ""
 "Resetting will replace the stored settings with the defaults. Your current "
 "settings — including the corrupt value — will be backed up automatically and "
@@ -308,27 +308,27 @@ msgstr ""
 "backup automaticamente e poderão ser restauradas depois pelo menu do "
 "cabeçalho."
 
-#: assets/js/components/SettingsApp.jsx:71
+#: assets/js/components/SettingsApp.jsx:70
 msgid "Connection Error"
 msgstr "Erro de conexão"
 
-#: assets/js/components/SettingsApp.jsx:81
+#: assets/js/components/SettingsApp.jsx:80
 msgid "Retrying..."
 msgstr "Tentando novamente..."
 
-#: assets/js/components/SettingsApp.jsx:82
+#: assets/js/components/SettingsApp.jsx:81
 msgid "Try Again"
 msgstr "Tentar novamente"
 
-#: assets/js/components/SettingsApp.jsx:89
+#: assets/js/components/SettingsApp.jsx:88
 msgid "Need help fixing this issue?"
 msgstr "Precisa de ajuda para resolver este problema?"
 
-#: assets/js/components/SettingsApp.jsx:99
+#: assets/js/components/SettingsApp.jsx:98
 msgid "View Troubleshooting Guide"
 msgstr "Ver guia de solução de problemas"
 
-#: assets/js/components/SettingsApp.jsx:164
+#: assets/js/components/SettingsApp.jsx:158
 msgid "Loading settings..."
 msgstr "Carregando configurações..."
 
