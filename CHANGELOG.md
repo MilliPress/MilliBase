@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.11.3](https://github.com/MilliPress/MilliBase/compare/v2.11.2...v2.11.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* **admin:** stop using the Animate component that WordPress 7.2 deprecates ([#89](https://github.com/MilliPress/MilliBase/issues/89)) ([9aab497](https://github.com/MilliPress/MilliBase/commit/9aab497e1460ee43d854166ae978f8aa23ef048f))
+
 ## [2.11.2](https://github.com/MilliPress/MilliBase/compare/v2.11.1...v2.11.2) (2026-12-09)
 
 
