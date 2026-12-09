@@ -77,11 +77,16 @@ final class Import extends Command {
 			WP_CLI::error( 'Invalid JSON in file.' );
 		}
 
+		/** @var array<string, mixed> $data */
+		$errors = $settings->validate( $data );
+		if ( array() !== $errors ) {
+			WP_CLI::error( implode( ' ', $errors ) );
+		}
+
 		if ( ! $merge ) {
 			WP_CLI::confirm( 'Import will replace all existing settings. Continue?', $assoc_args );
 		}
 
-		/** @var array<string, mixed> $data */
 		if ( ! $settings->import( $data, (bool) $merge ) ) {
 			WP_CLI::error( 'Import failed. No valid modules found in the provided data.' );
 		}

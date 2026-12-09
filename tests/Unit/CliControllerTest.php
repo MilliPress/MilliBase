@@ -211,6 +211,87 @@ it('sets a value and reports success', function () {
     expect(WP_CLI::$calls['success'][0][0])->toContain('7200');
 });
 
+function pattern_settings(): Settings
+{
+    $settings = new Settings([
+        'slug'     => 'testcli',
+        'defaults' => ['storage' => ['prefix' => 'mll']],
+    ]);
+    $schema = new MilliBase\Schema([
+        'tabs' => [[
+            'name'     => 'general',
+            'sections' => [[
+                'id'     => 'storage',
+                'fields' => [[
+                    'key'             => 'storage.prefix',
+                    'type'            => 'text',
+                    'label'           => 'Key Prefix',
+                    'pattern'         => '^[A-Za-z0-9_-]{1,32}$',
+                    'pattern_message' => 'Letters, digits, hyphens and underscores only.',
+                ]],
+            ]],
+        ]],
+    ]);
+    $settings->set_validator([$schema, 'validate']);
+
+    return $settings;
+}
+
+it('rejects a set whose value fails the field pattern and stores nothing', function () {
+    $settings = pattern_settings();
+    $set      = make_command(Set::class, [], $settings);
+
+    expect(fn () => $set(['storage.prefix', 'shop*'], []))
+        ->toThrow(RuntimeException::class, 'Letters, digits, hyphens and underscores only.');
+    expect($settings->get('storage.prefix'))->toBe('mll');
+});
+
+it('sets a value that matches the field pattern', function () {
+    $settings = pattern_settings();
+    $set      = make_command(Set::class, [], $settings);
+    $set(['storage.prefix', 'shop_a-1'], []);
+
+    expect($settings->get('storage.prefix'))->toBe('shop_a-1');
+});
+
+it('checks a coerced value against the field pattern as the string it is stored as', function () {
+    $settings = pattern_settings();
+    $set      = make_command(Set::class, [], $settings);
+
+    expect(fn () => $set(['storage.prefix', '1.5'], []))
+        ->toThrow(RuntimeException::class, 'Letters, digits, hyphens and underscores only.');
+    expect($settings->get('storage.prefix'))->toBe('mll');
+});
+
+it('rejects an import whose value fails the field pattern and stores nothing', function () {
+    $settings = pattern_settings();
+    $tmpfile  = tempnam(sys_get_temp_dir(), 'millibase_test_');
+    file_put_contents($tmpfile, json_encode(['storage' => ['prefix' => 'bad value']]));
+
+    try {
+        expect(fn () => make_command(Import::class, [], $settings)([], ['file' => $tmpfile]))
+            ->toThrow(RuntimeException::class, 'Letters, digits, hyphens and underscores only.');
+        expect($settings->get('storage.prefix'))->toBe('mll');
+        expect($settings->has_backup())->toBeFalse();
+    } finally {
+        unlink($tmpfile);
+    }
+});
+
+it('rejects an import whose numeric value fails the field pattern', function () {
+    $settings = pattern_settings();
+    $tmpfile  = tempnam(sys_get_temp_dir(), 'millibase_test_');
+    file_put_contents($tmpfile, '{"storage":{"prefix":1.5}}');
+
+    try {
+        expect(fn () => make_command(Import::class, [], $settings)([], ['file' => $tmpfile]))
+            ->toThrow(RuntimeException::class, 'Letters, digits, hyphens and underscores only.');
+        expect($settings->get('storage.prefix'))->toBe('mll');
+    } finally {
+        unlink($tmpfile);
+    }
+});
+
 it('coerces boolean string values on set', function () {
     $settings = new Settings([
         'slug'     => 'testcli',

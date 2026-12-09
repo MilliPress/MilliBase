@@ -625,6 +625,7 @@ final class Manager {
 		// instances.
 		$settings->merge_defaults( $schema->get_defaults() );
 		$settings->merge_preserved_keys( $schema->get_preserved_keys() );
+		$settings->set_validator( array( $schema, 'validate' ) );
 
 		return $settings;
 	}

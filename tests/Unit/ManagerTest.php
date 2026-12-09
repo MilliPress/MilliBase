@@ -201,6 +201,45 @@ it('settings_group_for() returns the same Group for both Managers under a shared
     expect($group->resolve(true)->is_network())->toBeTrue();
 });
 
+it('gives each scope\'s Settings the value check of its own schema', function () {
+    $reflection = new ReflectionClass(Manager::class);
+    $groups     = $reflection->getProperty('settings_groups');
+    $groups->setAccessible(true);
+    $groups->setValue(null, []);
+    $fingerprints = $reflection->getProperty('registered_fingerprints');
+    $fingerprints->setAccessible(true);
+    $fingerprints->setValue(null, []);
+    $GLOBALS['__milli_test_actions'] = [];
+
+    $network_tabs = [[
+        'name'     => 'general',
+        'sections' => [[
+            'id'     => 'storage',
+            'fields' => [[
+                'key'     => 'storage.prefix',
+                'type'    => 'text',
+                'label'   => 'Key Prefix',
+                'pattern' => '^[a-z]+$',
+            ]],
+        ]],
+    ]];
+
+    new Manager('validator-test', static fn () => ['tabs' => []]);
+    new Manager('validator-test', static fn () => ['tabs' => $network_tabs, 'network' => true]);
+
+    foreach ($GLOBALS['__milli_test_actions']['init'] ?? [] as $by_priority) {
+        foreach ($by_priority as $cb) {
+            $cb();
+        }
+    }
+
+    $group = Manager::settings_group_for('validator-test');
+    $tree  = ['storage' => ['prefix' => 'shop*']];
+
+    expect($group->resolve(true)->validate($tree))->toHaveKey('storage.prefix');
+    expect($group->resolve(false)->validate($tree))->toBe([]);
+});
+
 it('settings_group_for() returns null when cli is disabled', function () {
     $reflection = new ReflectionClass(Manager::class);
     $groups     = $reflection->getProperty('settings_groups');

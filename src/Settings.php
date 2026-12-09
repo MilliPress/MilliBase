@@ -161,6 +161,13 @@ final class Settings {
 	private bool $bypass_schema_filter = false;
 
 	/**
+	 * The schema's value check.
+	 *
+	 * @var callable|null
+	 */
+	private $validator = null;
+
+	/**
 	 * When true, {@see self::fire_setting_changed_hooks()} returns without
 	 * firing. Set around the reset preservation write-back so re-storing an
 	 * unchanged preserved value does not emit a phantom "added" change event.
@@ -336,6 +343,35 @@ final class Settings {
 		$this->preserved_keys = array_values(
 			array_unique( array_merge( $this->preserved_keys, array_filter( $keys, 'is_string' ) ) )
 		);
+	}
+
+	/**
+	 * Set the check behind {@see self::validate()}.
+	 *
+	 * @since 2.11.2
+	 *
+	 * @param callable $validator The schema's value check.
+	 */
+	public function set_validator( callable $validator ): void {
+		$this->validator = $validator;
+	}
+
+	/**
+	 * Check values against their fields' constraints.
+	 *
+	 * @since 2.11.2
+	 *
+	 * @param array<string, mixed> $values Settings tree.
+	 * @return array<string, string> Messages by dot-notation key.
+	 */
+	public function validate( array $values ): array {
+		if ( null === $this->validator ) {
+			return array();
+		}
+
+		$errors = ( $this->validator )( $values );
+
+		return is_array( $errors ) ? array_filter( $errors, 'is_string' ) : array();
 	}
 
 	/**
