@@ -2,17 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MilliBase\n"
 "Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09T12:57:28+00:00\n"
+"PO-Revision-Date: 2026-09-12 09:31+0000\n"
 "Last-Translator: Philipp Wellmer <philipp@millipress.com>\n"
 "Language-Team: Polish (Poland) <https://translate.millipress.com/projects/"
 "millicache/millibase/pl_PL/>\n"
+"Language: pl_PL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-11T20:52:37+00:00\n"
-"PO-Revision-Date: 2026-09-12 09:31+0000\n"
 "X-Generator: Weblate 2026.7.1\n"
 "X-Domain: millibase\n"
-"Language: pl_PL\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
 
@@ -25,7 +25,9 @@ msgstr "Operacje udostępniane przez %s."
 #. translators: 1: ability id as supplied; 2: host plugin slug.
 #: src/Abilities/Controller.php:178
 #, php-format
-msgid "Ability id \"%1$s\" contains a forward slash. Use bare ids; MilliBase auto-prefixes them with \"%2$s/\"."
+msgid ""
+"Ability id \"%1$s\" contains a forward slash. Use bare ids; MilliBase auto-"
+"prefixes them with \"%2$s/\"."
 msgstr ""
 "Identyfikator ability „%1$s” zawiera ukośnik. Używaj identyfikatorów bez "
 "prefiksu; MilliBase automatycznie dodaje do nich prefiks „%2$s/”."
@@ -42,9 +44,14 @@ msgstr "Eksportuj ustawienia sieci"
 msgid "Export Settings"
 msgstr "Eksportuj ustawienia"
 
-#. translators: An AI reads this to decide when to call this operation. Keep `module` verbatim; it is a literal API field name, not a word to translate.
 #: src/Abilities/Framework.php:67
-msgid "Export the network settings as an object keyed by module name (site settings are not included). Pass the optional `module` argument to limit which modules are populated; the response shape is always module → settings. Passwords and API keys are never returned: a configured secret reads back as a row of bullet characters, an unconfigured one as an empty string. Never treat a masked value as the real one."
+msgid ""
+"Export the network settings as an object keyed by module name (site settings "
+"are not included). Pass the optional `module` argument to limit which "
+"modules are populated; the response shape is always module → settings. "
+"Passwords and API keys are never returned: a configured secret reads back as "
+"a row of bullet characters, an unconfigured one as an empty string. Never "
+"treat a masked value as the real one."
 msgstr ""
 "Eksportuje ustawienia sieci jako obiekt pogrupowany według nazw modułów "
 "(ustawienia witryny nie są uwzględniane). Opcjonalny argument `module` "
@@ -54,9 +61,14 @@ msgstr ""
 "jako pusty ciąg. Zamaskowanej wartości nigdy nie należy traktować jako "
 "prawdziwej."
 
-#. translators: An AI reads this to decide when to call this operation. Keep `module` verbatim; it is a literal API field name, not a word to translate.
 #: src/Abilities/Framework.php:69
-msgid "Export the site settings as an object keyed by module name. Pass the optional `module` argument to limit which modules are populated; the response shape is always module → settings. Passwords and API keys are never returned: a configured secret reads back as a row of bullet characters, an unconfigured one as an empty string. Never treat a masked value as the real one."
+msgid ""
+"Export the site settings as an object keyed by module name. Pass the "
+"optional `module` argument to limit which modules are populated; the "
+"response shape is always module → settings. Passwords and API keys are never "
+"returned: a configured secret reads back as a row of bullet characters, an "
+"unconfigured one as an empty string. Never treat a masked value as the real "
+"one."
 msgstr ""
 "Eksportuje ustawienia witryny jako obiekt pogrupowany według nazw modułów. "
 "Opcjonalny argument `module` ogranicza, które moduły zostaną wypełnione; "
@@ -66,14 +78,18 @@ msgstr ""
 "nigdy nie należy traktować jako prawdziwej."
 
 #: src/Abilities/Framework.php:82
-msgid "Settings keyed by module name; each module is an object of key/value pairs."
+msgid ""
+"Settings keyed by module name; each module is an object of key/value pairs."
 msgstr ""
 "Ustawienia pogrupowane według nazw modułów; każdy moduł jest obiektem par "
 "klucz/wartość."
 
 #. translators: An AI reads this. Keep `network-settings-export` verbatim; it is a literal operation name.
 #: src/Abilities/Framework.php:111
-msgid "This is a site of a multisite installation, so network-owned modules are absent here rather than unconfigured; read those with `network-settings-export`."
+msgid ""
+"This is a site of a multisite installation, so network-owned modules are "
+"absent here rather than unconfigured; read those with `network-settings-"
+"export`."
 msgstr ""
 "To jest witryna w instalacji multisite, więc moduły należące do sieci są "
 "tutaj nieobecne, a nie nieskonfigurowane; odczytaj je za pomocą `network-"
@@ -87,17 +103,19 @@ msgstr "Zresetuj ustawienia sieci do wartości domyślnych"
 msgid "Reset Settings to Defaults"
 msgstr "Zresetuj ustawienia do wartości domyślnych"
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep the automatic-backup promise intact; it is what makes the reset recoverable.
 #: src/Abilities/Framework.php:156
-msgid "Reset the network settings to their defaults (site settings are not affected). An automatic backup is created before the reset."
+msgid ""
+"Reset the network settings to their defaults (site settings are not "
+"affected). An automatic backup is created before the reset."
 msgstr ""
 "Resetuje ustawienia sieci do wartości domyślnych (ustawienia witryny "
 "pozostają bez zmian). Przed zresetowaniem tworzona jest automatyczna kopia "
 "zapasowa."
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep the automatic-backup promise intact; it is what makes the reset recoverable.
 #: src/Abilities/Framework.php:158
-msgid "Reset the site settings to their defaults. An automatic backup is created before the reset."
+msgid ""
+"Reset the site settings to their defaults. An automatic backup is created "
+"before the reset."
 msgstr ""
 "Resetuje ustawienia witryny do wartości domyślnych. Przed zresetowaniem "
 "tworzona jest automatyczna kopia zapasowa."
@@ -110,18 +128,23 @@ msgstr "Utwórz kopię zapasową ustawień sieci"
 msgid "Back Up Settings"
 msgstr "Utwórz kopię zapasową ustawień"
 
-#. translators: An AI reads this to decide when to call this operation. Keep the 3-day expiry; an AI may offer this as a safety net before a risky change.
 #: src/Abilities/Framework.php:203
-msgid "Take a backup of the current network settings (site settings are not included). There is one backup slot, so this replaces any earlier backup, and settings-restore always restores this one. The response reports when it expires."
+msgid ""
+"Take a backup of the current network settings (site settings are not "
+"included). There is one backup slot, so this replaces any earlier backup, "
+"and settings-restore always restores this one. The response reports when it "
+"expires."
 msgstr ""
 "Tworzy kopię zapasową bieżących ustawień sieci (ustawienia witryny nie są "
 "uwzględniane). Dostępne jest tylko jedno miejsce na kopię zapasową, więc "
 "zastępuje ona każdą wcześniejszą kopię, a settings-restore zawsze przywraca "
 "właśnie tę. Odpowiedź informuje, kiedy kopia traci ważność."
 
-#. translators: An AI reads this to decide when to call this operation. Keep the 3-day expiry; an AI may offer this as a safety net before a risky change.
 #: src/Abilities/Framework.php:205
-msgid "Take a backup of the current site settings. There is one backup slot, so this replaces any earlier backup, and settings-restore always restores this one. The response reports when it expires."
+msgid ""
+"Take a backup of the current site settings. There is one backup slot, so "
+"this replaces any earlier backup, and settings-restore always restores this "
+"one. The response reports when it expires."
 msgstr ""
 "Tworzy kopię zapasową bieżących ustawień witryny. Dostępne jest tylko jedno "
 "miejsce na kopię zapasową, więc zastępuje ona każdą wcześniejszą kopię, a "
@@ -135,7 +158,9 @@ msgstr ""
 "modułów."
 
 #: src/Abilities/Framework.php:232
-msgid "ISO 8601 timestamp after which the backup is gone and settings-restore has nothing to restore."
+msgid ""
+"ISO 8601 timestamp after which the backup is gone and settings-restore has "
+"nothing to restore."
 msgstr ""
 "Znacznik czasu ISO 8601, po którym kopia zapasowa znika i settings-restore "
 "nie ma już czego przywrócić."
@@ -148,23 +173,27 @@ msgstr "Przywróć ustawienia sieci z kopii zapasowej"
 msgid "Restore Settings from Backup"
 msgstr "Przywróć ustawienia z kopii zapasowej"
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep `success: false` verbatim; it is a literal response value the AI checks for.
 #: src/Abilities/Framework.php:264
-msgid "Restore the most recent network settings backup (site settings are not affected). Returns success: false when no backup is available."
+msgid ""
+"Restore the most recent network settings backup (site settings are not "
+"affected). Returns success: false when no backup is available."
 msgstr ""
 "Przywraca najnowszą kopię zapasową ustawień sieci (ustawienia witryny "
 "pozostają bez zmian). Zwraca success: false, gdy żadna kopia zapasowa nie "
 "jest dostępna."
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep `success: false` verbatim; it is a literal response value the AI checks for.
 #: src/Abilities/Framework.php:266
-msgid "Restore the most recent site settings backup. Returns success: false when no backup is available."
+msgid ""
+"Restore the most recent site settings backup. Returns success: false when no "
+"backup is available."
 msgstr ""
 "Przywraca najnowszą kopię zapasową ustawień witryny. Zwraca success: false, "
 "gdy żadna kopia zapasowa nie jest dostępna."
 
 #: src/Manager.php:180
-msgid "MilliBase\\Manager requires a non-empty slug; nothing will be registered for this consumer."
+msgid ""
+"MilliBase\\Manager requires a non-empty slug; nothing will be registered for "
+"this consumer."
 msgstr ""
 "MilliBase\\Manager wymaga niepustego slugu; dla tego konsumenta nic nie "
 "zostanie zarejestrowane."
@@ -172,7 +201,10 @@ msgstr ""
 #. translators: 1: slug, 2: network-mode value (true/false).
 #: src/Manager.php:348
 #, php-format
-msgid "A MilliBase Manager is already registered for slug \"%1$s\" with network=%2$s. Two Managers sharing a primary slug must differ in `network` mode (one per-site, one network). Use distinct slugs otherwise."
+msgid ""
+"A MilliBase Manager is already registered for slug \"%1$s\" with "
+"network=%2$s. Two Managers sharing a primary slug must differ in `network` "
+"mode (one per-site, one network). Use distinct slugs otherwise."
 msgstr ""
 "Dla slugu „%1$s” jest już zarejestrowany MilliBase Manager z network=%2$s. "
 "Dwa Managery o tym samym głównym slugu muszą różnić się trybem `network` "
@@ -207,8 +239,7 @@ msgstr "Nie udało się wykonać akcji ustawień: "
 msgid "Settings payload must be an object."
 msgstr "Dane ustawień muszą być obiektem."
 
-#. translators: %s: field label.
-#: src/Schema.php:326
+#: src/Schema.php:328
 #, php-format
 msgid "%s contains characters that are not allowed."
 msgstr "%s zawiera niedozwolone znaki."
@@ -230,8 +261,7 @@ msgstr "Zapisywanie…"
 msgid "Save Settings"
 msgstr "Zapisz ustawienia"
 
-#: assets/js/components/Header.jsx:172
-#: assets/js/components/Header.jsx:286
+#: assets/js/components/Header.jsx:172 assets/js/components/Header.jsx:286
 msgid "More Actions"
 msgstr "Więcej akcji"
 
@@ -272,7 +302,10 @@ msgid "Reload"
 msgstr "Przeładuj"
 
 #: assets/js/components/SettingsApp.jsx:58
-msgid "Resetting will replace the stored settings with the defaults. Your current settings — including the corrupt value — will be backed up automatically and can be restored later from the header menu."
+msgid ""
+"Resetting will replace the stored settings with the defaults. Your current "
+"settings — including the corrupt value — will be backed up automatically and "
+"can be restored later from the header menu."
 msgstr ""
 "Zresetowanie zastąpi zapisane ustawienia wartościami domyślnymi. Bieżące "
 "ustawienia, łącznie z uszkodzoną wartością, zostaną automatycznie zapisane w "

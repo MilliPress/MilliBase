@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MilliBase\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-11T20:52:37+00:00\n"
+"POT-Creation-Date: 2026-12-09T12:57:28+00:00\n"
 "PO-Revision-Date: 2026-09-11 12:54+0000\n"
 "Last-Translator: Philipp Wellmer <philipp@millipress.com>\n"
 "Language-Team: French (France) <https://translate.millipress.com/projects/"
@@ -43,7 +43,6 @@ msgstr "Exporter les réglages du réseau"
 msgid "Export Settings"
 msgstr "Exporter les réglages"
 
-#. translators: An AI reads this to decide when to call this operation. Keep `module` verbatim; it is a literal API field name, not a word to translate.
 #: src/Abilities/Framework.php:67
 msgid ""
 "Export the network settings as an object keyed by module name (site settings "
@@ -61,7 +60,6 @@ msgstr ""
 "comme une chaîne vide. Ne jamais considérer une valeur masquée comme la "
 "valeur réelle."
 
-#. translators: An AI reads this to decide when to call this operation. Keep `module` verbatim; it is a literal API field name, not a word to translate.
 #: src/Abilities/Framework.php:69
 msgid ""
 "Export the site settings as an object keyed by module name. Pass the "
@@ -104,7 +102,6 @@ msgstr "Réinitialiser les réglages du réseau aux valeurs par défaut"
 msgid "Reset Settings to Defaults"
 msgstr "Réinitialiser les réglages aux valeurs par défaut"
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep the automatic-backup promise intact; it is what makes the reset recoverable.
 #: src/Abilities/Framework.php:156
 msgid ""
 "Reset the network settings to their defaults (site settings are not "
@@ -114,7 +111,6 @@ msgstr ""
 "du site ne sont pas affectés). Une sauvegarde automatique est créée avant la "
 "réinitialisation."
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep the automatic-backup promise intact; it is what makes the reset recoverable.
 #: src/Abilities/Framework.php:158
 msgid ""
 "Reset the site settings to their defaults. An automatic backup is created "
@@ -131,7 +127,6 @@ msgstr "Sauvegarder les réglages du réseau"
 msgid "Back Up Settings"
 msgstr "Sauvegarder les réglages"
 
-#. translators: An AI reads this to decide when to call this operation. Keep the 3-day expiry; an AI may offer this as a safety net before a risky change.
 #: src/Abilities/Framework.php:203
 msgid ""
 "Take a backup of the current network settings (site settings are not "
@@ -144,7 +139,6 @@ msgstr ""
 "remplace donc toute sauvegarde antérieure, et settings-restore restaure "
 "toujours celle-ci. La réponse indique quand elle expire."
 
-#. translators: An AI reads this to decide when to call this operation. Keep the 3-day expiry; an AI may offer this as a safety net before a risky change.
 #: src/Abilities/Framework.php:205
 msgid ""
 "Take a backup of the current site settings. There is one backup slot, so "
@@ -176,7 +170,6 @@ msgstr "Restaurer les réglages du réseau depuis la sauvegarde"
 msgid "Restore Settings from Backup"
 msgstr "Restaurer les réglages depuis la sauvegarde"
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep `success: false` verbatim; it is a literal response value the AI checks for.
 #: src/Abilities/Framework.php:264
 msgid ""
 "Restore the most recent network settings backup (site settings are not "
@@ -186,7 +179,6 @@ msgstr ""
 "du site ne sont pas affectés). Renvoie success: false lorsqu’aucune "
 "sauvegarde n’est disponible."
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep `success: false` verbatim; it is a literal response value the AI checks for.
 #: src/Abilities/Framework.php:266
 msgid ""
 "Restore the most recent site settings backup. Returns success: false when no "
@@ -244,8 +236,7 @@ msgstr "Impossible d’exécuter l’action de réglages : "
 msgid "Settings payload must be an object."
 msgstr "Le payload des réglages doit être un objet."
 
-#. translators: %s: field label.
-#: src/Schema.php:326
+#: src/Schema.php:328
 #, php-format
 msgid "%s contains characters that are not allowed."
 msgstr "%s contient des caractères non autorisés."

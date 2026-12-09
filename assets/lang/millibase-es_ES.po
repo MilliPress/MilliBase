@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MilliBase\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-11T20:52:37+00:00\n"
+"POT-Creation-Date: 2026-12-09T12:57:28+00:00\n"
 "PO-Revision-Date: 2026-09-11 12:54+0000\n"
 "Last-Translator: Philipp Wellmer <philipp@millipress.com>\n"
 "Language-Team: Spanish (Spain) <https://translate.millipress.com/projects/"
@@ -43,7 +43,6 @@ msgstr "Exportar los ajustes de la red"
 msgid "Export Settings"
 msgstr "Exportar los ajustes"
 
-#. translators: An AI reads this to decide when to call this operation. Keep `module` verbatim; it is a literal API field name, not a word to translate.
 #: src/Abilities/Framework.php:67
 msgid ""
 "Export the network settings as an object keyed by module name (site settings "
@@ -61,7 +60,6 @@ msgstr ""
 "como una cadena vacía. Nunca trates un valor enmascarado como si fuera el "
 "real."
 
-#. translators: An AI reads this to decide when to call this operation. Keep `module` verbatim; it is a literal API field name, not a word to translate.
 #: src/Abilities/Framework.php:69
 msgid ""
 "Export the site settings as an object keyed by module name. Pass the "
@@ -104,7 +102,6 @@ msgstr "Restablecer los ajustes de la red a los valores por defecto"
 msgid "Reset Settings to Defaults"
 msgstr "Restablecer los ajustes a los valores por defecto"
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep the automatic-backup promise intact; it is what makes the reset recoverable.
 #: src/Abilities/Framework.php:156
 msgid ""
 "Reset the network settings to their defaults (site settings are not "
@@ -114,7 +111,6 @@ msgstr ""
 "sitio no se ven afectados). Antes del restablecimiento se crea una copia de "
 "seguridad automática."
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep the automatic-backup promise intact; it is what makes the reset recoverable.
 #: src/Abilities/Framework.php:158
 msgid ""
 "Reset the site settings to their defaults. An automatic backup is created "
@@ -131,7 +127,6 @@ msgstr "Hacer una copia de seguridad de los ajustes de la red"
 msgid "Back Up Settings"
 msgstr "Hacer una copia de seguridad de los ajustes"
 
-#. translators: An AI reads this to decide when to call this operation. Keep the 3-day expiry; an AI may offer this as a safety net before a risky change.
 #: src/Abilities/Framework.php:203
 msgid ""
 "Take a backup of the current network settings (site settings are not "
@@ -144,7 +139,6 @@ msgstr ""
 "esta sustituye a cualquier copia anterior y settings-restore siempre "
 "restaura esta. La respuesta indica cuándo caduca."
 
-#. translators: An AI reads this to decide when to call this operation. Keep the 3-day expiry; an AI may offer this as a safety net before a risky change.
 #: src/Abilities/Framework.php:205
 msgid ""
 "Take a backup of the current site settings. There is one backup slot, so "
@@ -178,7 +172,6 @@ msgstr "Restaurar los ajustes de la red desde la copia de seguridad"
 msgid "Restore Settings from Backup"
 msgstr "Restaurar los ajustes desde la copia de seguridad"
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep `success: false` verbatim; it is a literal response value the AI checks for.
 #: src/Abilities/Framework.php:264
 msgid ""
 "Restore the most recent network settings backup (site settings are not "
@@ -188,7 +181,6 @@ msgstr ""
 "ajustes del sitio no se ven afectados). Devuelve success: false cuando no "
 "hay ninguna copia de seguridad disponible."
 
-#. translators: An AI reads this to decide when to call this destructive operation. Keep `success: false` verbatim; it is a literal response value the AI checks for.
 #: src/Abilities/Framework.php:266
 msgid ""
 "Restore the most recent site settings backup. Returns success: false when no "
@@ -248,8 +240,7 @@ msgstr "No se ha podido ejecutar la acción de ajustes: "
 msgid "Settings payload must be an object."
 msgstr "El payload de los ajustes debe ser un objeto."
 
-#. translators: %s: field label.
-#: src/Schema.php:326
+#: src/Schema.php:328
 #, php-format
 msgid "%s contains characters that are not allowed."
 msgstr "%s contiene caracteres no permitidos."
