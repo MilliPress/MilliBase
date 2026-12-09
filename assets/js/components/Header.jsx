@@ -6,7 +6,6 @@
 import { __ } from '@wordpress/i18n';
 import { createElement, useEffect, useRef, useState } from '@wordpress/element';
 import {
-	Animate,
 	Button,
 	Dropdown,
 	Flex,
@@ -298,13 +297,7 @@ const Header = () => {
 			</PanelBody>
 
 			{ ( isLoading || isSaving ) && (
-				<Animate type="slide-in" options={ { origin: 'top center' } }>
-					{ ( { className } ) => (
-						<ProgressBar
-							className={ `millibase-progress ${ className }` }
-						/>
-					) }
-				</Animate>
+				<ProgressBar className="millibase-progress" />
 			) }
 		</>
 	);
