@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.11.2](https://github.com/MilliPress/MilliBase/compare/v2.11.1...v2.11.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **cli:** reject values that fail their field's pattern on config set and import ([#87](https://github.com/MilliPress/MilliBase/issues/87)) ([294274a](https://github.com/MilliPress/MilliBase/commit/294274a989097be418f1ed93ef7ad682fe4e4879))
+
 ## [2.11.1](https://github.com/MilliPress/MilliBase/compare/v2.11.0...v2.11.1) (2026-11-27)
 
 
