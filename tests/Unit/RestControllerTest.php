@@ -613,6 +613,35 @@ it('rejects a save whose value fails the field pattern and persists nothing', fu
     expect($GLOBALS['__milli_test_options']['test']['storage']['prefix'])->toBe('mll');
 });
 
+it('rejects a save whose numeric value fails the field pattern', function () {
+    $GLOBALS['__milli_test_options'] = [];
+
+    $result = pattern_controller()->save_settings_value(settings_request(['storage' => ['prefix' => 1.5]]));
+
+    expect($result)->toBeInstanceOf(WP_Error::class);
+    expect($result->get_error_data()['errors'])->toHaveKey('storage.prefix');
+    expect($GLOBALS['__milli_test_options'])->toBe([]);
+});
+
+it('checks numbers and booleans against the pattern as strings', function () {
+    $schema = new MilliBase\Schema([
+        'tabs' => [[
+            'name'     => 'general',
+            'sections' => [[
+                'id'     => 'storage',
+                'fields' => [['key' => 'storage.code', 'type' => 'text', 'label' => 'Code', 'pattern' => '^\\d{4}$']],
+            ]],
+        ]],
+    ]);
+
+    expect($schema->validate(['storage' => ['code' => 1234]]))->toBe([]);
+    expect($schema->validate(['storage' => ['code' => 123]]))->toHaveKey('storage.code');
+    expect($schema->validate(['storage' => ['code' => true]]))->toHaveKey('storage.code');
+    expect($schema->validate(['storage' => ['code' => false]]))->toBe([]);
+    expect($schema->validate(['storage' => ['code' => null]]))->toBe([]);
+    expect($schema->validate(['storage' => ['code' => ['x']]]))->toBe([]);
+});
+
 it('persists a save whose value matches the field pattern', function () {
     $GLOBALS['__milli_test_options']['test'] = ['storage' => ['prefix' => 'mll']];
 

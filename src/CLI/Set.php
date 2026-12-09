@@ -63,6 +63,11 @@ final class Set extends Command {
 			WP_CLI::error( "Cannot set '{$key}' because it is defined as a constant." );
 		}
 
+		$errors = $settings->validate( array( $parts[0] => array( $setting_key => $value ) ) );
+		if ( array() !== $errors ) {
+			WP_CLI::error( implode( ' ', $errors ) );
+		}
+
 		if ( ! $settings->set( $key, $value ) ) {
 			WP_CLI::error( "Failed to set '{$key}'." );
 		}

@@ -287,6 +287,7 @@ final class Schema {
 	 * `pattern_message` overrides the message.
 	 *
 	 * @since 2.10.0
+	 * @since 2.11.2 Checks numbers and booleans as the string they are stored as.
 	 *
 	 * @param mixed $values The payload about to be persisted.
 	 *
@@ -309,7 +310,8 @@ final class Schema {
 
 			$module_values = $values[ $module ] ?? null;
 			$value         = is_array( $module_values ) ? ( $module_values[ $name ] ?? null ) : null;
-			if ( ! is_string( $value ) || '' === $value ) {
+			$value         = is_scalar( $value ) ? (string) $value : '';
+			if ( '' === $value ) {
 				continue;
 			}
 
