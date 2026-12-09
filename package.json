@@ -25,5 +25,8 @@
         "fix:style": "wp-scripts lint-style assets/css/**/*.scss --fix",
         "test:js": "wp-scripts test-unit-js",
         "translate": "wp i18n make-pot . assets/lang/millibase.pot --domain=millibase --package-name=\"MilliBase\" --exclude=vendor,node_modules,build,tests,bin"
+    },
+    "overrides": {
+        "websocket-driver": "^0.8.0"
     }
 }
