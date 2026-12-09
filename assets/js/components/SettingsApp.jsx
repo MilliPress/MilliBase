@@ -6,7 +6,6 @@
 import { __ } from '@wordpress/i18n';
 import { useState } from '@wordpress/element';
 import {
-	Animate,
 	TabPanel,
 	Button,
 } from '@wordpress/components';
@@ -146,29 +145,22 @@ const SettingsApp = ( { config } ) => {
 			{ ( () => {
 					if ( isLoadingSettings ) {
 						return (
-							<Animate
-								type="slide-in"
-								options={ { origin: 'top center' } }
-							>
-								{ ( { } ) => (
-									<div className="millibase-loading-container">
-										<p
-											style={ {
-												textAlign: 'center',
-												margin: '0',
-												padding: '15px 20px',
-												borderBottom: '1px solid #e0e0e0',
-												fontWeight: '500',
-											} }
-										>
-											{ __(
-												'Loading settings...',
-												'millibase'
-											) }
-										</p>
-									</div>
-								) }
-							</Animate>
+							<div className="millibase-loading-container">
+								<p
+									style={ {
+										textAlign: 'center',
+										margin: '0',
+										padding: '15px 20px',
+										borderBottom: '1px solid #e0e0e0',
+										fontWeight: '500',
+									} }
+								>
+									{ __(
+										'Loading settings...',
+										'millibase'
+									) }
+								</p>
+							</div>
 						);
 					}
 
@@ -202,41 +194,34 @@ const SettingsApp = ( { config } ) => {
 					}
 
 					return (
-						<Animate
-							type="slide-in"
-							options={ { origin: 'top' } }
+						<TabPanel
+							// TabPanel reads `initialTabName` only on
+							// mount. Keying on the active tab remounts
+							// it so programmatic setActiveTab()/hash
+							// navigation actually switches the view.
+							key={ initialTab }
+							className="millibase-tabs"
+							style={ {
+								border: '1px solid #ddd',
+								marginLeft: '-1px',
+								marginRight: '-1px',
+							} }
+							initialTabName={ initialTab }
+							onSelect={ ( tabName ) => {
+								setActiveTab( tabName );
+								window.scrollTo( {
+									top: 0,
+									behavior: 'instant',
+								} );
+							} }
+							tabs={ tabs }
 						>
-							{ ( { className } ) => (
-								<TabPanel
-									// TabPanel reads `initialTabName` only on
-									// mount. Keying on the active tab remounts
-									// it so programmatic setActiveTab()/hash
-									// navigation actually switches the view.
-									key={ initialTab }
-									className={ `millibase-tabs ${ className }` }
-									style={ {
-										border: '1px solid #ddd',
-										marginLeft: '-1px',
-										marginRight: '-1px',
-									} }
-									initialTabName={ initialTab }
-									onSelect={ ( tabName ) => {
-										setActiveTab( tabName );
-										window.scrollTo( {
-											top: 0,
-											behavior: 'instant',
-										} );
-									} }
-									tabs={ tabs }
-								>
-									{ ( tab ) => (
-										<div className="millibase-tab-content">
-											<TabRenderer tab={ tab } />
-										</div>
-									) }
-								</TabPanel>
+							{ ( tab ) => (
+								<div className="millibase-tab-content">
+									<TabRenderer tab={ tab } />
+								</div>
 							) }
-						</Animate>
+						</TabPanel>
 					);
 				} )() }
 		</div>
