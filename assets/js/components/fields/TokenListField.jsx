@@ -18,6 +18,7 @@ const TokenListField = ( { field, value, onChange, disabled } ) => (
 		disabled={ disabled }
 		onChange={ onChange }
 		suggestions={ [] }
+		tokenizeOnBlur
 	/>
 );
 
