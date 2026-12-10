@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.11.4](https://github.com/MilliPress/MilliBase/compare/v2.11.3...v2.11.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* **fields:** keep an entry typed into a token list when you leave the field without pressing Enter ([39868b3](https://github.com/MilliPress/MilliBase/commit/39868b33c69c90640bfee0ce5ae2e7c78433eef3))
+
 ## [2.11.3](https://github.com/MilliPress/MilliBase/compare/v2.11.2...v2.11.3) (2026-12-09)
 
 
